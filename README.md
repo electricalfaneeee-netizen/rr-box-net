@@ -1,3 +1,3 @@
 # rrBoxNet
 
-A neural network designed for trading. It creates a risk reward box, and then evaluates the chance of the price reaching a boundary of the box, whether it is profit, loss, or expiry.
+A PyTorch-based framework that combines a traditional trading technique with deep reinforcement learning. After creating and overlaying boundaries, the model evaluates path-based chances of crossing specific boundaries.
