@@ -12,7 +12,6 @@ flowchart LR
   end
   BoxModel --- BoxModelOutput
   subgraph BoxModelOutput ["Box Model Output: [ATR mult, 1:x R:R, candle length]"]
-    direction LR
     SL["ATR Multiplier<br/>(Stop-Loss Distance)"]
     TP["1:x R:R (output x)<br/>(Take-Profit Target)"]
     Hold["Candle Length<br/>(Max Trade Duration)"]
@@ -22,7 +21,6 @@ flowchart LR
     C --> E
   end
   subgraph PredictionModelOutput ["Prediction Model Output (softmax)"]
-    direction LR
     P["Profit probability"]
     L["Loss probability"]
     TO["Timeout probability"]
